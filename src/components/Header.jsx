@@ -10,7 +10,7 @@ const Header = () => {
 
   return (
     <header className="header">
-      <h2><a href="/">Inish</a></h2>
+      <h2><a href="https://inish16.github.io/React-Portfolio">Inish</a></h2>
 
       <button
         className="menu-btn"
